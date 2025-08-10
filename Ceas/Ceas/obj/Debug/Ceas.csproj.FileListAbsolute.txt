@@ -1,0 +1,16 @@
+D:\Marius\Didactic\2013-2014\POO\Laborator\L11\Ceas\Ceas\bin\Debug\Ceas.exe.config
+D:\Marius\Didactic\2013-2014\POO\Laborator\L11\Ceas\Ceas\bin\Debug\Ceas.exe
+D:\Marius\Didactic\2013-2014\POO\Laborator\L11\Ceas\Ceas\bin\Debug\Ceas.pdb
+D:\Marius\Didactic\2013-2014\POO\Laborator\L11\Ceas\Ceas\obj\Debug\Ceas.Form1.resources
+D:\Marius\Didactic\2013-2014\POO\Laborator\L11\Ceas\Ceas\obj\Debug\Ceas.Properties.Resources.resources
+D:\Marius\Didactic\2013-2014\POO\Laborator\L11\Ceas\Ceas\obj\Debug\Ceas.csproj.GenerateResource.Cache
+D:\Marius\Didactic\2013-2014\POO\Laborator\L11\Ceas\Ceas\obj\Debug\Ceas.exe
+D:\Marius\Didactic\2013-2014\POO\Laborator\L11\Ceas\Ceas\obj\Debug\Ceas.pdb
+d:\Marius\Didactic\2014-2015\POO\Laborator\L13\Ceas\Ceas\bin\Debug\Ceas.exe.config
+d:\Marius\Didactic\2014-2015\POO\Laborator\L13\Ceas\Ceas\obj\Debug\Ceas.exe
+d:\Marius\Didactic\2014-2015\POO\Laborator\L13\Ceas\Ceas\obj\Debug\Ceas.pdb
+d:\Marius\Didactic\2014-2015\POO\Laborator\L13\Ceas\Ceas\bin\Debug\Ceas.exe
+d:\Marius\Didactic\2014-2015\POO\Laborator\L13\Ceas\Ceas\bin\Debug\Ceas.pdb
+d:\Marius\Didactic\2014-2015\POO\Laborator\L13\Ceas\Ceas\obj\Debug\Ceas.Form1.resources
+d:\Marius\Didactic\2014-2015\POO\Laborator\L13\Ceas\Ceas\obj\Debug\Ceas.Properties.Resources.resources
+d:\Marius\Didactic\2014-2015\POO\Laborator\L13\Ceas\Ceas\obj\Debug\Ceas.csproj.GenerateResource.Cache
